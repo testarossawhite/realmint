@@ -1,0 +1,713 @@
+[
+ {
+  "startedAtUtc": "2026-12-11T10:54:59.018Z",
+  "finishedAtUtc": "2026-12-11T10:55:54.436Z",
+  "watchlist": [
+   "USDC",
+   "SOL",
+   "BONK",
+   "TRUMP",
+   "PEPE",
+   "WIF",
+   "JUP"
+  ],
+  "firstRoundInThisProcess": true,
+  "totals": {
+   "tickers": 7,
+   "exactSymbolMints": 38,
+   "impersonatorPatternMints": 9,
+   "refusals": 1
+  },
+  "rows": [
+   {
+    "ticker": "USDC",
+    "verdict": "anchored",
+    "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "exactSymbolMints": 2,
+    "impersonatorPatternMints": 0,
+    "newMints": null,
+    "others": [
+     {
+      "mint": "F3UfckxLPtCmFQZ8WDkDsYiwDHFzpdFrC1sfNkEofJH1",
+      "name": "UpSide Down Cat",
+      "poolsInSearch": 0,
+      "uniqueTraders24h": 0,
+      "maxPoolReserveUsd": null,
+      "volume24hUsd": 0,
+      "oldestPoolAt": null,
+      "patterns": [],
+      "newSinceLastRound": null
+     }
+    ],
+    "nearMissPatterns": [
+     {
+      "mint": "Htgg8GCZV3xh8UfYxAgcDQs6kWogX34xdFjB6kY4ruNV",
+      "symbol": "USDC-ERC20",
+      "maxPoolReserveUsd": 309506101.2024,
+      "uniqueTraders24h": 2,
+      "patterns": [
+       "spoof_reserve",
+       "reserve_inconsistency"
+      ]
+     },
+     {
+      "mint": "59MXhaEAzfHfjZKtcXVPTKkks5hJheLjHrU56veFuJ7q",
+      "symbol": "USDC-SOL",
+      "maxPoolReserveUsd": 209712718.0745,
+      "uniqueTraders24h": 2,
+      "patterns": [
+       "spoof_reserve",
+       "reserve_inconsistency"
+      ]
+     },
+     {
+      "mint": "FBeyAjnTUFbkwEwGSUBJngoSp6r3Re5QZFhsngHvRDTr",
+      "symbol": "USDC-SOL",
+      "maxPoolReserveUsd": 209684517.6067,
+      "uniqueTraders24h": 2,
+      "patterns": [
+       "spoof_reserve",
+       "reserve_inconsistency"
+      ]
+     },
+     {
+      "mint": "75ZTNHej96mTQVUitQymcnBuuxtqivTqn7jQYMxfa9vb",
+      "symbol": "USDC-TRC20",
+      "maxPoolReserveUsd": 209624176.7234,
+      "uniqueTraders24h": 2,
+      "patterns": [
+       "spoof_reserve",
+       "reserve_inconsistency"
+      ]
+     },
+     {
+      "mint": "7fQYrJUX5MhJPktGsrLfy9LGRABJjWYimzfVme4odBHK",
+      "symbol": "USDC-BEP20",
+      "maxPoolReserveUsd": 209605696.0129,
+      "uniqueTraders24h": 2,
+      "patterns": [
+       "spoof_reserve",
+       "reserve_inconsistency"
+      ]
+     },
+     {
+      "mint": "HGF2yKFCwVmn5pXqp9xUfieFfsNMT26ponQ7c2vMh4BD",
+      "symbol": "USDC-TON",
+      "maxPoolReserveUsd": 209571384.5726,
+      "uniqueTraders24h": 2,
+      "patterns": [
+       "spoof_reserve",
+       "reserve_inconsistency"
+      ]
+     },
+     {
+      "mint": "USDmfBdUgrKiGNxaEcUEdK5aiaiDyeFTywgtEQjVXAd",
+      "symbol": "USDC-BSC",
+      "maxPoolReserveUsd": 209524366.469,
+      "uniqueTraders24h": 2,
+      "patterns": [
+       "spoof_reserve",
+       "reserve_inconsistency"
+      ]
+     },
+     {
+      "mint": "RF5QFRL8AjD9vbCD5PbV1gJWkyBh2a6CoZPyfNNJQup",
+      "symbol": "USDC-BSC",
+      "maxPoolReserveUsd": 209379562.5108,
+      "uniqueTraders24h": 2,
+      "patterns": [
+       "spoof_reserve",
+       "reserve_inconsistency"
+      ]
+     }
+    ],
+    "fetchedAtUtc": "2026-12-11T10:55:07.418Z"
+   },
+   {
+    "ticker": "SOL",
+    "verdict": "anchored",
+    "mint": "So11111111111111111111111111111111111111112",
+    "exactSymbolMints": 3,
+    "impersonatorPatternMints": 2,
+    "newMints": null,
+    "others": [
+     {
+      "mint": "5vhw96LZoKA4K8kbBkTJXBYvJSN1RWJzJgJbYEorBChv",
+      "name": "Solana",
+      "poolsInSearch": 1,
+      "uniqueTraders24h": 5,
+      "maxPoolReserveUsd": 1615090907.3693,
+      "volume24hUsd": 160490.239503011,
+      "oldestPoolAt": "2026-08-13T04:59:54Z",
+      "patterns": [
+       "spoof_reserve",
+       "reserve_inconsistency"
+      ],
+      "newSinceLastRound": null
+     },
+     {
+      "mint": "AyiQP43hqPXRfJNH1kcRVS7jq1AjbCqXK2E4jxmWVP5u",
+      "name": "Solana",
+      "poolsInSearch": 1,
+      "uniqueTraders24h": 2,
+      "maxPoolReserveUsd": 2182389271.7429,
+      "volume24hUsd": 160790.94849263,
+      "oldestPoolAt": "2026-10-23T05:46:04Z",
+      "patterns": [
+       "spoof_reserve",
+       "reserve_inconsistency"
+      ],
+      "newSinceLastRound": null
+     }
+    ],
+    "nearMissPatterns": [
+     {
+      "mint": "6Dyz9eEBoQaXMcU3SNhAva1rZ1EsfjADsaYJFMGnK52G",
+      "symbol": "Solana",
+      "maxPoolReserveUsd": 1558494471.2554,
+      "uniqueTraders24h": 8,
+      "patterns": [
+       "reserve_inconsistency"
+      ]
+     },
+     {
+      "mint": "G557w7eM3TzJ8aQtWfKzDe5DrfYRWh65NRtZJ8EuAcJv",
+      "symbol": "SOL-USDC",
+      "maxPoolReserveUsd": 1002742967.1042,
+      "uniqueTraders24h": 3,
+      "patterns": [
+       "spoof_reserve",
+       "reserve_inconsistency"
+      ]
+     },
+     {
+      "mint": "2KMWPNXYqxGJh8HNok3qz3ZaadX8DBm1m8AMfbdQTp79",
+      "symbol": "SOL-USDT",
+      "maxPoolReserveUsd": 313544471.0305,
+      "uniqueTraders24h": 2,
+      "patterns": [
+       "spoof_reserve",
+       "reserve_inconsistency"
+      ]
+     },
+     {
+      "mint": "FNoLRw6ZmUnmkAuAuYiXkM6kuoBq9rvNR2S2R2F5HMvr",
+      "symbol": "SOL-USDT",
+      "maxPoolReserveUsd": 311076891.2023,
+      "uniqueTraders24h": 2,
+      "patterns": [
+       "spoof_reserve",
+       "reserve_inconsistency"
+      ]
+     },
+     {
+      "mint": "DJHaWMXwHhsASSNfJuabMhwKfcNRoRi4a34fuDtpr5SN",
+      "symbol": "SOL-USDT",
+      "maxPoolReserveUsd": 310855593.3293,
+      "uniqueTraders24h": 2,
+      "patterns": [
+       "spoof_reserve",
+       "reserve_inconsistency"
+      ]
+     },
+     {
+      "mint": "JAJcMpe5wHjY6JF3vU8AivVKz4K1r4etVpTL34FSJXon",
+      "symbol": "SOL-USDC",
+      "maxPoolReserveUsd": 310479207.6322,
+      "uniqueTraders24h": 2,
+      "patterns": [
+       "spoof_reserve",
+       "reserve_inconsistency"
+      ]
+     },
+     {
+      "mint": "CcebvydWy5u1zkGEzkD6qdoor3YJjaDNXFFAt9x2zkRZ",
+      "symbol": "SOL-USDT",
+      "maxPoolReserveUsd": 309051381.2406,
+      "uniqueTraders24h": 2,
+      "patterns": [
+       "spoof_reserve",
+       "reserve_inconsistency"
+      ]
+     },
+     {
+      "mint": "GaF47JdgRsM2jXikjjRSbHiQLZ7mGfVapBPkehXCjXtZ",
+      "symbol": "SOL-USDC",
+      "maxPoolReserveUsd": 220750589.809,
+      "uniqueTraders24h": 2,
+      "patterns": [
+       "spoof_reserve",
+       "reserve_inconsistency"
+      ]
+     }
+    ],
+    "fetchedAtUtc": "2026-12-11T10:55:19.206Z"
+   },
+   {
+    "ticker": "BONK",
+    "verdict": "anchored",
+    "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+    "exactSymbolMints": 8,
+    "impersonatorPatternMints": 1,
+    "newMints": null,
+    "others": [
+     {
+      "mint": "7bAkjyqxsHnJDHepEswT1v4XCpBV58a8CmQgtQh4uZp8",
+      "name": "Bonk",
+      "poolsInSearch": 1,
+      "uniqueTraders24h": 151,
+      "maxPoolReserveUsd": 2006.6805,
+      "volume24hUsd": 15280.0489433754,
+      "oldestPoolAt": "2026-12-10T18:33:10Z",
+      "patterns": [],
+      "newSinceLastRound": null
+     },
+     {
+      "mint": "J5zdHWnP2gRfWz2vt9YeGaCH6JAmryti6NkD8FtSajeg",
+      "name": "Bonk",
+      "poolsInSearch": 1,
+      "uniqueTraders24h": 54,
+      "maxPoolReserveUsd": 1068.6401,
+      "volume24hUsd": 5442.9732173588,
+      "oldestPoolAt": "2026-12-10T21:55:32Z",
+      "patterns": [],
+      "newSinceLastRound": null
+     },
+     {
+      "mint": "BZZuUYHAvpRia8yawDZpogs8Eyk1dV5z1D9dUAtFbonk",
+      "name": "Bonk",
+      "poolsInSearch": 1,
+      "uniqueTraders24h": 23,
+      "maxPoolReserveUsd": 1979.9542,
+      "volume24hUsd": 2101.4176949104,
+      "oldestPoolAt": "2026-12-10T21:56:37Z",
+      "patterns": [],
+      "newSinceLastRound": null
+     },
+     {
+      "mint": "DAqFQV5woY3zgNzwxz6i2xVgLa1ZjoZcwaK1kgp2Httb",
+      "name": "BONK COIN",
+      "poolsInSearch": 1,
+      "uniqueTraders24h": 5,
+      "maxPoolReserveUsd": 2401.1043,
+      "volume24hUsd": 1299.8385346797,
+      "oldestPoolAt": "2026-12-11T00:22:20Z",
+      "patterns": [],
+      "newSinceLastRound": null
+     },
+     {
+      "mint": "ikkkPeHpU6mrZMcVm5jnB6gX3cgz5uwMJxD8nLT8ya2",
+      "name": "bonkcoin",
+      "poolsInSearch": 1,
+      "uniqueTraders24h": 5,
+      "maxPoolReserveUsd": 1823.3025,
+      "volume24hUsd": 54.0847237926,
+      "oldestPoolAt": "2026-12-09T17:00:10Z",
+      "patterns": [],
+      "newSinceLastRound": null
+     },
+     {
+      "mint": "26DGn7rZDwvhRvxh7hwbRd4UvuWMK9TfSDBgc1DDpump",
+      "name": "Bonk",
+      "poolsInSearch": 1,
+      "uniqueTraders24h": 1,
+      "maxPoolReserveUsd": 2538.9601,
+      "volume24hUsd": 580.33054862,
+      "oldestPoolAt": "2026-12-10T18:33:28Z",
+      "patterns": [],
+      "newSinceLastRound": null
+     },
+     {
+      "mint": "BonkUg9t46HnxF4erZzmnB4Ae6oEcDS4V66zqUoUhwWY",
+      "name": "Bonk",
+      "poolsInSearch": 1,
+      "uniqueTraders24h": 1,
+      "maxPoolReserveUsd": 1666872.7226,
+      "volume24hUsd": 0.9379995811,
+      "oldestPoolAt": "2026-03-13T11:43:15Z",
+      "patterns": [
+       "spoof_reserve",
+       "reserve_inconsistency"
+      ],
+      "newSinceLastRound": null
+     }
+    ],
+    "nearMissPatterns": [],
+    "fetchedAtUtc": "2026-12-11T10:55:27.354Z"
+   },
+   {
+    "ticker": "TRUMP",
+    "verdict": "anchored",
+    "mint": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+    "exactSymbolMints": 4,
+    "impersonatorPatternMints": 0,
+    "newMints": null,
+    "others": [
+     {
+      "mint": "BSTRcHwwjy1quAJ94vrHhFhRwbaNV1Xk8iEu1voFpump",
+      "name": "Special Agent Trump",
+      "poolsInSearch": 1,
+      "uniqueTraders24h": 116,
+      "maxPoolReserveUsd": 2346.5111,
+      "volume24hUsd": 16482.0932016078,
+      "oldestPoolAt": "2026-12-10T15:32:19Z",
+      "patterns": [],
+      "newSinceLastRound": null
+     },
+     {
+      "mint": "HaP8r3ksG76PhQLTqR8FYBeNiQpejcFbQmiHbg787Ut1",
+      "name": "MAGA (Wormhole)",
+      "poolsInSearch": 1,
+      "uniqueTraders24h": 5,
+      "maxPoolReserveUsd": 4973.7368,
+      "volume24hUsd": 175.3775628605,
+      "oldestPoolAt": "2024-01-21T01:03:02Z",
+      "patterns": [],
+      "newSinceLastRound": null
+     },
+     {
+      "mint": "H7wBAbrmYYbXobMud2L2GNaTDCMCry9UaxqMPjZ4ndVJ",
+      "name": "Trump45_Trump47",
+      "poolsInSearch": 1,
+      "uniqueTraders24h": 2,
+      "maxPoolReserveUsd": 1494.8335,
+      "volume24hUsd": 1.5878910664,
+      "oldestPoolAt": "2024-11-18T02:05:00Z",
+      "patterns": [],
+      "newSinceLastRound": null
+     }
+    ],
+    "nearMissPatterns": [],
+    "fetchedAtUtc": "2026-12-11T10:55:34.739Z"
+   },
+   {
+    "ticker": "PEPE",
+    "verdict": "refused_no_solana_anchor",
+    "mint": null,
+    "exactSymbolMints": 15,
+    "impersonatorPatternMints": 6,
+    "newMints": null,
+    "others": [
+     {
+      "mint": "B5WTLaRwaUQpKk7ir1wniNB6m5o8GgMrimhKMYan2R6B",
+      "name": "Pepe",
+      "poolsInSearch": 1,
+      "uniqueTraders24h": 32,
+      "maxPoolReserveUsd": 142588.2713,
+      "volume24hUsd": 928.0948050148,
+      "oldestPoolAt": "2024-05-25T17:38:31Z",
+      "patterns": [],
+      "newSinceLastRound": null
+     },
+     {
+      "mint": "8jzRznet3cR3Y1KhciwUxKEqPku3BLcfiJLpVjMU3NF7",
+      "name": "PEPE",
+      "poolsInSearch": 0,
+      "uniqueTraders24h": 0,
+      "maxPoolReserveUsd": null,
+      "volume24hUsd": 0,
+      "oldestPoolAt": null,
+      "patterns": [],
+      "newSinceLastRound": null
+     },
+     {
+      "mint": "2drbqrDAsWnEmKWiHHN6xnvPmSqz3GCfizgFmBE3ETCH",
+      "name": "Pepecoin",
+      "poolsInSearch": 1,
+      "uniqueTraders24h": 973,
+      "maxPoolReserveUsd": 3878.1131,
+      "volume24hUsd": 208594.85585992,
+      "oldestPoolAt": "2026-12-11T01:06:38Z",
+      "patterns": [],
+      "newSinceLastRound": null
+     },
+     {
+      "mint": "PEPEqnuuCDbBC89p1u9vpnP1KQ2oj1xTcQBsjt9X55m",
+      "name": "Pepe",
+      "poolsInSearch": 4,
+      "uniqueTraders24h": 741,
+      "maxPoolReserveUsd": 78333.3784,
+      "volume24hUsd": 266229.83471833187,
+      "oldestPoolAt": "2026-09-18T19:13:21Z",
+      "patterns": [],
+      "newSinceLastRound": null
+     },
+     {
+      "mint": "S4aci7Ba5YCGTyZTQbytWhahJs7nV5h4yGTCaCHETCH",
+      "name": "Pepecoin",
+      "poolsInSearch": 1,
+      "uniqueTraders24h": 174,
+      "maxPoolReserveUsd": 2589.6845,
+      "volume24hUsd": 29098.6603015814,
+      "oldestPoolAt": "2026-12-11T01:07:05Z",
+      "patterns": [],
+      "newSinceLastRound": null
+     },
+     {
+      "mint": "AgYFEH6QHyFLFURdE5Gg1Hk3DrZpQ11k45XCe2ULpump",
+      "name": "Pepecoin",
+      "poolsInSearch": 1,
+      "uniqueTraders24h": 169,
+      "maxPoolReserveUsd": 2916.3038,
+      "volume24hUsd": 28664.29058491,
+      "oldestPoolAt": "2026-12-11T01:15:27Z",
+      "patterns": [],
+      "newSinceLastRound": null
+     },
+     {
+      "mint": "1dDrFHnUXQTy4soueVYQJSk7JNuidTo5sLoSwufpump",
+      "name": "Pepecoin",
+      "poolsInSearch": 1,
+      "uniqueTraders24h": 23,
+      "maxPoolReserveUsd": 2473.987,
+      "volume24hUsd": 3379.9491616523,
+      "oldestPoolAt": "2026-12-10T18:32:13Z",
+      "patterns": [],
+      "newSinceLastRound": null
+     },
+     {
+      "mint": "CnXWXvQyzhbYYqHX5hhaedEUuDZ7m6bioALBbMjnRX8Y",
+      "name": "Pepecoin",
+      "poolsInSearch": 1,
+      "uniqueTraders24h": 11,
+      "maxPoolReserveUsd": 2670.5398,
+      "volume24hUsd": 3521.0640458944,
+      "oldestPoolAt": "2026-12-11T01:06:45Z",
+      "patterns": [],
+      "newSinceLastRound": null
+     },
+     {
+      "mint": "7nfd3f4sxQcMgxEbvNFu3UJstmLXcWUywAsts5xuiFF3",
+      "name": "Pepe",
+      "poolsInSearch": 1,
+      "uniqueTraders24h": 2,
+      "maxPoolReserveUsd": 3676205.8974,
+      "volume24hUsd": 160558.151195655,
+      "oldestPoolAt": "2026-08-22T05:33:35Z",
+      "patterns": [
+       "spoof_reserve",
+       "reserve_inconsistency"
+      ],
+      "newSinceLastRound": null
+     },
+     {
+      "mint": "FapHHLT2Log3nX1RQynuYbTWPx5kwxswaJuYLxiwy8ir",
+      "name": "Pepe",
+      "poolsInSearch": 1,
+      "uniqueTraders24h": 2,
+      "maxPoolReserveUsd": 3900847.7989,
+      "volume24hUsd": 160486.6299652,
+      "oldestPoolAt": "2026-10-14T05:21:41Z",
+      "patterns": [
+       "spoof_reserve",
+       "reserve_inconsistency"
+      ],
+      "newSinceLastRound": null
+     },
+     {
+      "mint": "EGK2NLMyBy4ijKKT2LWxaR5j3iVdYL6BF8hvSM2Cp5Qe",
+      "name": "PEPE",
+      "poolsInSearch": 1,
+      "uniqueTraders24h": 2,
+      "maxPoolReserveUsd": 2811690.3867,
+      "volume24hUsd": 160444.058418686,
+      "oldestPoolAt": "2026-07-04T04:58:00Z",
+      "patterns": [
+       "spoof_reserve",
+       "reserve_inconsistency"
+      ],
+      "newSinceLastRound": null
+     },
+     {
+      "mint": "7rwt1qNyj2nax6XduUFpQBn48aoS4UttSMcxhwxPEgwa",
+      "name": "Pepe",
+      "poolsInSearch": 1,
+      "uniqueTraders24h": 2,
+      "maxPoolReserveUsd": 3757542.3342,
+      "volume24hUsd": 160432.125799327,
+      "oldestPoolAt": "2026-11-17T03:29:00Z",
+      "patterns": [
+       "spoof_reserve",
+       "reserve_inconsistency"
+      ],
+      "newSinceLastRound": null
+     },
+     {
+      "mint": "BktN8iz9mV9MEPwLDZKMSCzqwZQ5kXt5QM4z6DjSDXen",
+      "name": "Pepe",
+      "poolsInSearch": 1,
+      "uniqueTraders24h": 2,
+      "maxPoolReserveUsd": 2828238.5345,
+      "volume24hUsd": 160366.575962671,
+      "oldestPoolAt": "2026-08-04T19:10:10Z",
+      "patterns": [
+       "spoof_reserve",
+       "reserve_inconsistency"
+      ],
+      "newSinceLastRound": null
+     },
+     {
+      "mint": "3Dqb9PytTmkjvf9AGus1m2brGoc2VcVxBULTcHRaMPPn",
+      "name": "Pepe",
+      "poolsInSearch": 1,
+      "uniqueTraders24h": 2,
+      "maxPoolReserveUsd": 2283724.6023,
+      "volume24hUsd": 126319.577835433,
+      "oldestPoolAt": "2026-03-27T12:49:49Z",
+      "patterns": [
+       "spoof_reserve",
+       "reserve_inconsistency"
+      ],
+      "newSinceLastRound": null
+     },
+     {
+      "mint": "3tS6fbLh2P8tzxXuqCiHZpZhsxJpmrR3Xb9psmypnp69",
+      "name": "pepecoin on SOL",
+      "poolsInSearch": 1,
+      "uniqueTraders24h": 2,
+      "maxPoolReserveUsd": 11380.061,
+      "volume24hUsd": 36.0094569323,
+      "oldestPoolAt": "2023-12-23T16:20:45Z",
+      "patterns": [],
+      "newSinceLastRound": null
+     }
+    ],
+    "nearMissPatterns": [],
+    "fetchedAtUtc": "2026-12-11T10:55:43.472Z"
+   },
+   {
+    "ticker": "WIF",
+    "verdict": "anchored",
+    "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+    "exactSymbolMints": 5,
+    "impersonatorPatternMints": 0,
+    "newMints": null,
+    "others": [
+     {
+      "mint": "HSwBnbLRMeyxfYGwjwLegCYViHGjSDzkt3oZ4MhYpump",
+      "name": "catwifhat",
+      "poolsInSearch": 1,
+      "uniqueTraders24h": 219,
+      "maxPoolReserveUsd": 1320.6802,
+      "volume24hUsd": 23844.2201627241,
+      "oldestPoolAt": "2026-12-10T10:15:26Z",
+      "patterns": [],
+      "newSinceLastRound": null
+     },
+     {
+      "mint": "knf6hbsTZYAQMz96sGLtML16R25MAdrkGLVrR2Mpump",
+      "name": "catino wif hat",
+      "poolsInSearch": 1,
+      "uniqueTraders24h": 25,
+      "maxPoolReserveUsd": 1328.2802,
+      "volume24hUsd": 1965.0109370629,
+      "oldestPoolAt": "2026-12-10T17:15:50Z",
+      "patterns": [],
+      "newSinceLastRound": null
+     },
+     {
+      "mint": "FbVP4c4EnnTD85gsDtjWrA35hRMH6p5sqoZFs4wChf7V",
+      "name": "Shiba wif hat",
+      "poolsInSearch": 1,
+      "uniqueTraders24h": 4,
+      "maxPoolReserveUsd": 2460.6038,
+      "volume24hUsd": 2052.6659118847,
+      "oldestPoolAt": "2026-12-10T22:10:17Z",
+      "patterns": [],
+      "newSinceLastRound": null
+     },
+     {
+      "mint": "FbL8ZVYwW7kLQG3pNbjELBu7QnahhSCvWxUEk1gHpump",
+      "name": "Cat Wif Armor",
+      "poolsInSearch": 1,
+      "uniqueTraders24h": 4,
+      "maxPoolReserveUsd": 2476.3484,
+      "volume24hUsd": 870.9676314444,
+      "oldestPoolAt": "2026-12-10T22:05:58Z",
+      "patterns": [],
+      "newSinceLastRound": null
+     }
+    ],
+    "nearMissPatterns": [],
+    "fetchedAtUtc": "2026-12-11T10:55:50.118Z"
+   },
+   {
+    "ticker": "JUP",
+    "verdict": "anchored",
+    "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+    "exactSymbolMints": 1,
+    "impersonatorPatternMints": 0,
+    "newMints": null,
+    "others": [],
+    "nearMissPatterns": [
+     {
+      "mint": "JuprjznTrTSp2UFa3ZBUFgwdAmtZCq4MQCwysN55USD",
+      "symbol": "JupUSD",
+      "maxPoolReserveUsd": 6979478.7352,
+      "uniqueTraders24h": 898,
+      "patterns": [
+       "extreme_repetition"
+      ]
+     }
+    ],
+    "fetchedAtUtc": "2026-12-11T10:55:54.434Z"
+   }
+  ],
+  "seen": {
+   "USDC": [
+    "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+    "F3UfckxLPtCmFQZ8WDkDsYiwDHFzpdFrC1sfNkEofJH1"
+   ],
+   "SOL": [
+    "So11111111111111111111111111111111111111112",
+    "5vhw96LZoKA4K8kbBkTJXBYvJSN1RWJzJgJbYEorBChv",
+    "AyiQP43hqPXRfJNH1kcRVS7jq1AjbCqXK2E4jxmWVP5u"
+   ],
+   "BONK": [
+    "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+    "7bAkjyqxsHnJDHepEswT1v4XCpBV58a8CmQgtQh4uZp8",
+    "J5zdHWnP2gRfWz2vt9YeGaCH6JAmryti6NkD8FtSajeg",
+    "BZZuUYHAvpRia8yawDZpogs8Eyk1dV5z1D9dUAtFbonk",
+    "DAqFQV5woY3zgNzwxz6i2xVgLa1ZjoZcwaK1kgp2Httb",
+    "ikkkPeHpU6mrZMcVm5jnB6gX3cgz5uwMJxD8nLT8ya2",
+    "26DGn7rZDwvhRvxh7hwbRd4UvuWMK9TfSDBgc1DDpump",
+    "BonkUg9t46HnxF4erZzmnB4Ae6oEcDS4V66zqUoUhwWY"
+   ],
+   "TRUMP": [
+    "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+    "BSTRcHwwjy1quAJ94vrHhFhRwbaNV1Xk8iEu1voFpump",
+    "HaP8r3ksG76PhQLTqR8FYBeNiQpejcFbQmiHbg787Ut1",
+    "H7wBAbrmYYbXobMud2L2GNaTDCMCry9UaxqMPjZ4ndVJ"
+   ],
+   "PEPE": [
+    "B5WTLaRwaUQpKk7ir1wniNB6m5o8GgMrimhKMYan2R6B",
+    "8jzRznet3cR3Y1KhciwUxKEqPku3BLcfiJLpVjMU3NF7",
+    "2drbqrDAsWnEmKWiHHN6xnvPmSqz3GCfizgFmBE3ETCH",
+    "PEPEqnuuCDbBC89p1u9vpnP1KQ2oj1xTcQBsjt9X55m",
+    "S4aci7Ba5YCGTyZTQbytWhahJs7nV5h4yGTCaCHETCH",
+    "AgYFEH6QHyFLFURdE5Gg1Hk3DrZpQ11k45XCe2ULpump",
+    "1dDrFHnUXQTy4soueVYQJSk7JNuidTo5sLoSwufpump",
+    "CnXWXvQyzhbYYqHX5hhaedEUuDZ7m6bioALBbMjnRX8Y",
+    "7nfd3f4sxQcMgxEbvNFu3UJstmLXcWUywAsts5xuiFF3",
+    "FapHHLT2Log3nX1RQynuYbTWPx5kwxswaJuYLxiwy8ir",
+    "EGK2NLMyBy4ijKKT2LWxaR5j3iVdYL6BF8hvSM2Cp5Qe",
+    "7rwt1qNyj2nax6XduUFpQBn48aoS4UttSMcxhwxPEgwa",
+    "BktN8iz9mV9MEPwLDZKMSCzqwZQ5kXt5QM4z6DjSDXen",
+    "3Dqb9PytTmkjvf9AGus1m2brGoc2VcVxBULTcHRaMPPn",
+    "3tS6fbLh2P8tzxXuqCiHZpZhsxJpmrR3Xb9psmypnp69"
+   ],
+   "WIF": [
+    "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+    "HSwBnbLRMeyxfYGwjwLegCYViHGjSDzkt3oZ4MhYpump",
+    "knf6hbsTZYAQMz96sGLtML16R25MAdrkGLVrR2Mpump",
+    "FbVP4c4EnnTD85gsDtjWrA35hRMH6p5sqoZFs4wChf7V",
+    "FbL8ZVYwW7kLQG3pNbjELBu7QnahhSCvWxUEk1gHpump"
+   ],
+   "JUP": [
+    "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN"
+   ]
+  },
+  "note": "One patrol round, run when called. Not a 24/7 daemon on free hosting — schedule patrol.mjs yourself for a persistent log (see README). Coverage per ticker: first 3 pages of CoinGecko onchain pool search.",
+  "attribution": "Data by CoinGecko. Verdicts are RealMint's own decision rules, not a CoinGecko field."
+ }
+]

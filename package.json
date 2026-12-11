@@ -1,0 +1,16 @@
+{
+  "name": "realmint",
+  "version": "1.0.0",
+  "description": "RealMint — the ticker is not the token. A deterministic decision agent that resolves a Solana ticker to the one mint the evidence supports, or refuses, with receipts. MCP + REST + patrol. Data by CoinGecko.",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test test.mjs",
+    "mcp": "node mcp.mjs",
+    "demo-agent": "node demo-agent.mjs",
+    "patrol": "node patrol.mjs"
+  },
+  "license": "MIT"
+}

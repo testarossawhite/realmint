@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RealMint — the ticker is not the token</title>
+<meta name="description" content="A deterministic decision agent that resolves a Solana ticker to the one mint the evidence supports — or refuses, with receipts. MCP, REST and a patrol. Data by CoinGecko.">
+<link rel="stylesheet" href="/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='44' fill='none' stroke='%23b3261e' stroke-width='7'/%3E%3Ctext x='50' y='66' font-size='46' font-family='Georgia' font-weight='bold' fill='%23b3261e' text-anchor='middle'%3ER%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="wordmark" href="/"><span class="seal">R</span> REALMINT</a>
+    <nav>
+      <a href="#verdict">Verdict</a><a href="#machines">For machines</a>
+      <a href="#patrol">Patrol</a><a href="#method">Method &amp; limits</a>
+    </nav>
+    <span class="attrib">Data by <strong>CoinGecko</strong></span>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <p class="kicker">Identity bureau for agents · Solana · deterministic, no model in the loop</p>
+    <h1>Your agent is about to buy a ticker.<br><em>Which mint did it mean?</em></h1>
+    <p class="lede">A ticker is not an identity. On 11 Dec 2026 the top “USDC” search results on Solana were
+      impersonators reporting up to <strong>$309M of reserve on 2 traders</strong> — real USDC never appeared as a
+      base token at all. RealMint is the decision layer agents ask <em>before</em> they act: one mint the evidence
+      supports, or a refusal with receipts. Over MCP, REST, and a patrol that watches for new impostors.</p>
+
+    <form id="resolve-form" autocomplete="off">
+      <label for="ticker">Ticker</label>
+      <div class="searchrow">
+        <span class="dollar">$</span>
+        <input id="ticker" name="ticker" maxlength="24" spellcheck="false"
+               placeholder="USDC" aria-label="Solana ticker to resolve">
+        <button type="submit" id="go">Resolve identity</button>
+      </div>
+    </form>
+    <div class="chips" id="chips">
+      <span class="chips-label">Checked live 11 Dec 2026, re-fetched when you click:</span>
+      <button data-t="USDC">USDC <small>the $309M impostor</small></button>
+      <button data-t="MOONCAT">MOONCAT <small>35 mints, one crowd</small></button>
+      <button data-t="PEPE">PEPE <small>refused</small></button>
+      <button data-t="CAT">CAT <small>two anchors</small></button>
+      <button data-t="BONK">BONK <small>the boring happy path</small></button>
+      <button data-t="SOL">SOL <small>$2.2B fake</small></button>
+    </div>
+    <p class="checkline">Handed a mint instead?
+      <button class="linklike" id="check-toggle" type="button">Check who it really is</button>
+    </p>
+    <form id="check-form" hidden>
+      <input id="mint-input" spellcheck="false" placeholder="Solana mint address, e.g. the one somebody pasted at your agent">
+      <button type="submit">Check mint</button>
+    </form>
+    <div id="status" role="status"></div>
+  </section>
+
+  <section id="verdict" hidden></section>
+  <section id="naive" hidden></section>
+  <section id="candidates" hidden></section>
+  <section id="nearmisses" hidden></section>
+
+  <section id="machines" class="block">
+    <h2><span class="no">§1</span> Built for machines. This page is the window.</h2>
+    <p>The users are agents. An LLM agent plugs RealMint in over <strong>MCP</strong> and is told, in the tool
+      description itself, to call it before acting on any Solana ticker and to respect <code>act: false</code>.
+      Anything else calls the same verdicts over REST. A bundled consumer agent (<code>demo-agent.mjs</code>)
+      shows the loop: ticker orders in, named mints or stand-downs out — no funds, no swaps, the decision is the product.</p>
+    <div class="cols">
+      <div>
+        <h3>MCP (stdio, zero dependencies)</h3>
+        <pre><code>{
+  "mcpServers": {
+    "realmint": {
+      "command": "node",
+      "args": ["/path/to/realmint/mcp.mjs"],
+      "env": { "COINGECKO_API_KEY": "your-key" }
+    }
+  }
+}</code></pre>
+        <p class="small">Tools: <code>resolve_token</code> · <code>check_mint</code> · <code>patrol_report</code>.
+          No key of your own? Set <code>REALMINT_API</code> to a deployment instead.
+          Protocol-tested with a real JSON-RPC client (<code>scripts/test-mcp.mjs</code>); not yet tested inside
+          Claude Code or Cursor themselves — said plainly, in the README too.</p>
+      </div>
+      <div>
+        <h3>REST, same brain</h3>
+        <pre><code>GET /api/resolve?ticker=PEPE
+→ { "verdict": "refused_no_solana_anchor",
+    "mint": null, "act": false,
+    "confidenceBasis": "The token this
+      ticker means (pepe, rank 49) is
+      listed on ethereum, … — not Solana.",
+    "candidates": [ … ], "rejected": [ … ] }
+
+GET /api/check?mint=…
+GET /api/patrol
+GET /api/health</code></pre>
+        <p class="small">Try it: <a href="/api/resolve?ticker=PEPE" target="_blank" rel="noopener">/api/resolve?ticker=PEPE</a> ·
+          <a href="/api/health" target="_blank" rel="noopener">/api/health</a>.
+          Narrow routes, rate-limited, key server-side. Not a proxy.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="patrol" class="block">
+    <h2><span class="no">§2</span> The patrol</h2>
+    <p>One round resolves the watchlist (USDC, SOL, BONK, TRUMP, PEPE, WIF, JUP) and records every exact-symbol
+      mint that is <em>not</em> the verdict, flagging impersonator patterns and mints new since the last round.
+      Honest hosting note: free serverless does not promise a tight cron, so this does not claim 24/7 — the button
+      runs a round now, and <code>patrol.mjs</code> is the same round for your own scheduler, with a persistent log.</p>
+    <button id="patrol-go" class="primary">Run one patrol round</button>
+    <span class="small" id="patrol-note">Seven live resolutions — cold, about a minute; then cached 10 minutes.</span>
+    <div id="patrol-out"></div>
+  </section>
+
+  <section id="method" class="block">
+    <h2><span class="no">§3</span> Method, thresholds, and the limits — same page</h2>
+    <div class="cols">
+      <div>
+        <h3>The rules, in order</h3>
+        <ol class="rules">
+          <li><strong>Anchor first.</strong> CoinGecko coin search, exact symbol only; the five best-ranked coins'
+            <code>platforms.solana</code> are actually checked. A strong anchor (rank ≤ 1,500) wins even if its
+            pools are noisy — activity does not unmake identity. Two comparably ranked anchors are a refusal.
+            An established coin with no Solana mint vetoes the local crowd: PEPE is not on Solana, however loud
+            fifteen mints claim otherwise.</li>
+          <li><strong>Candidates onchain.</strong> The first 3 pages of CoinGecko onchain pool search
+            (20 pools a page, cross-network, no total count), Solana kept, symbols verified on token rows —
+            never trusted from pool names. Quote-side appearances counted, because real USDC only ever shows up there.</li>
+          <li><strong>Impersonator patterns, mechanical:</strong> ≥ $100k reported reserve on ≤ 5 traders;
+            pool reserve ≥ 100× the token's total reserve; ≥ $100k volume on &lt; $100 reserve;
+            ≥ 150 sells per seller; metadata that links a rival mint (the MOONCAT copy literally pointed at the
+            original); newborn next to an established crowd. Every reason is printed per mint, with its numbers.</li>
+          <li><strong>The crowd, only with a margin.</strong> Unanchored, a mint needs ≥ 200 unique traders,
+            3× the nearest eligible rival, 2+ pools and real reserve. A weak, dormant listing can be overridden
+            in the open at 20× its crowd; listing and crowd both awake is a refusal.</li>
+          <li><strong>No magic score.</strong> CoinGecko's <code>gt_score</code> is shown as CoinGecko data and
+            deliberately not used as judge: on 11 Dec 2026 it scored the MOONCAT echo mint 73.5 against the crowd
+            mint's 55.3. A ready-made score picks the wrong cat.</li>
+        </ol>
+        <p class="small">Thresholds were calibrated post-hoc from a one-morning spike, then checked against 18 diverse
+          live tickers before this UI existed — the sweep, including the two rules it forced (native SOL refused
+          itself; MOONCAT's listing was dormant), is in the repo at <code>docs/calibration-2026-12-11.md</code>.</p>
+      </div>
+      <div>
+        <h3>What this cannot do</h3>
+        <ul class="limits">
+          <li><strong>Coverage is 3 pages × 20 pools.</strong> “35 exact-symbol mints in the first 3 pages” is the
+            claim, never “35 in existence”. A mint beyond coverage is invisible, and every verdict prints its coverage.</li>
+          <li><strong>Unique traders can be sybilled.</strong> The 3× margin, multi-pool rule and disqualifiers
+            reduce that risk; they do not delete it. <em>Crowd leader</em> means “best supported by the evidence
+            now”, not “the original”.</li>
+          <li><strong>Anchors can be stale or competing.</strong> A CoinGecko listing is a claim, not onchain proof —
+            which is why anchored verdicts still show the mint's onchain evidence, and weak listings can be
+            overridden or refused rather than crowned.</li>
+          <li><strong>Exact symbol only.</strong> Unicode homoglyphs and lookalike names (USDC-SOL) appear as near
+            misses for context; the verdict is about the exact symbol. Wrapped and bridged mints can be legitimate —
+            RealMint names them, it does not call them scams. The word it uses is <em>impersonator-pattern</em>,
+            with the pattern attached.</li>
+          <li><strong>Examples rot in hours.</strong> Every number here carries its UTC timestamp and is re-fetched
+            live; the 11 Dec 2026 cases are pinned as dated test fixtures in the repo.</li>
+          <li><strong>Identity is not quality.</strong> The correct mint can still rug. This is not financial advice
+            and it never says a token is good — only which token it is.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span><strong>RealMint</strong> — the ticker is not the token.</span>
+    <span>Data by <a href="https://www.coingecko.com" target="_blank" rel="noopener">CoinGecko</a>.
+      Verdicts and thresholds are RealMint's own decision rules, not a CoinGecko field.</span>
+    <span>Deterministic · zero dependencies · no funds, no swaps, no paid model.</span>
+  </div>
+</footer>
+<script src="/app.js"></script>
+</body>
+</html>
